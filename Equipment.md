@@ -30,6 +30,11 @@ Creates a new equipment object.
 | availableTo   | string | required | DateTime (Format: YYYY-MM-DDTHH:MM:SS) specifying the end time the equipment is available for renting.                 |
 | location      | string | required | The location the equipment can be retrieved from.                                                                      |
 
+### Returns
+
+Returns a equipment object if the call succeeded.
+
+
 
 ## Update an equipment
 
