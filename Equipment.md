@@ -1,5 +1,7 @@
-# Equipment 
+# Equipment data?
 
+
+# Equipment endpoints
 
 ## Get list of equipment
 
