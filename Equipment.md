@@ -16,6 +16,9 @@
 ## Get a specific equipment
 
 ## Create an equipment
+
+GET: `/api/equipment/`
+
 Creates a new equipment object.
 
 ### Parameters
